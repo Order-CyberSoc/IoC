@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "DELTA",
+  "date_local": "2026-12-13",
+  "timezone": "America/Santiago",
+  "generated_at_utc": "2026-12-13T04:52:38.119307+00:00",
+  "source_last_update_utc": "2026-12-13T02:52:08.761512+00:00",
+  "previous_snapshot_date": "2026-12-12",
+  "snapshot_interval_hours": 22.76,
+  "count_current": 28490,
+  "current_by_type": {
+    "ip": 8114,
+    "domain": 4616,
+    "sha256": 15760
+  },
+  "count_added": 1613,
+  "added_by_type": {
+    "ip": 694,
+    "domain": 151,
+    "sha256": 768
+  },
+  "count_removed": 1145,
+  "removed_by_type": {
+    "ip": 575,
+    "domain": 167,
+    "sha256": 403
+  },
+  "removed_due_ttl": 1145,
+  "approved_for_block": 0,
+  "production_feeds_changed": false,
+  "note": "Diferencias entre snapshots diarios, NO equivalen a bloqueos en FortiGate."
+}
